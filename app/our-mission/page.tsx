@@ -1,15 +1,18 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
-import { Flame, Home, ClipboardList, HandHeart } from 'lucide-react'
+import { Home, ClipboardList, HandHeart } from 'lucide-react'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { Reveal } from '@/components/reveal'
+import { SectionBackdrop } from '@/components/section-backdrop'
+import { FlameIcon } from '@/components/flame-icon'
+import { PhoenixMark } from '@/components/phoenix-mark'
 
 export const metadata: Metadata = {
-  title: 'Our Mission — Phoenix Pane Co.',
+  title: 'Our Mission — Phoenix Windows Co.',
   description:
-    'Born from the Eaton Fires. Phoenix Pane Co. donates 20% of every job to sustained Eaton Fire relief and recovery.',
+    'Born from the Eaton Fires. Phoenix Windows Co. donates 20% of every job to sustained Eaton Fire relief and recovery.',
 }
 
 function Divider() {
@@ -21,7 +24,7 @@ function Divider() {
 }
 
 const pledgeStats = [
-  { icon: Flame, text: '20% of every job donated' },
+  { icon: FlameIcon, text: '20% of every job donated' },
   { icon: Home, text: 'Supporting families still displaced' },
   { icon: ClipboardList, text: 'Full transparency — every donation posted publicly' },
 ]
@@ -51,21 +54,12 @@ export default function OurMissionPage() {
       <main className="flex-1">
         {/* Hero */}
         <section className="relative overflow-hidden bg-background">
-          <div
-            className="pointer-events-none absolute inset-0 opacity-50"
-            style={{
-              backgroundImage: 'url(/images/ember-texture.png)',
-              backgroundSize: 'cover',
-              backgroundPosition: 'center',
-            }}
-            aria-hidden="true"
-          />
-          <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-background/50 via-background/75 to-background" />
+          <SectionBackdrop variant="palms" />
           <div className="relative mx-auto max-w-3xl px-4 py-24 text-center sm:px-6 sm:py-32 lg:px-8">
             <Reveal>
               <p className="flex items-center justify-center gap-2 text-sm font-semibold uppercase tracking-widest text-accent">
                 Our Story
-                <Flame className="size-4" aria-hidden="true" />
+                <FlameIcon className="size-4" />
               </p>
             </Reveal>
             <Reveal delay={100}>
@@ -123,7 +117,7 @@ export default function OurMissionPage() {
 
         <Divider />
 
-        {/* Why Phoenix Pane Co. */}
+        {/* Why Phoenix Windows Co. */}
         <section className="bg-background">
           <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 sm:py-24 lg:px-8">
             <Reveal className="mx-auto max-w-3xl rounded-2xl border border-border bg-card px-6 py-12 text-center sm:px-12">
@@ -147,7 +141,7 @@ export default function OurMissionPage() {
                   give back to them.
                 </p>
                 <p>
-                  Phoenix Pane Co. is that business. Every window we clean, every
+                  Phoenix Windows Co. is that business. Every window we clean, every
                   job we take, 20% of the profits go directly to organizations
                   supporting sustained Eaton Fire victim aid. Not a one-time
                   donation.{' '}
@@ -168,18 +162,14 @@ export default function OurMissionPage() {
 
         {/* The 20% Pledge */}
         <section className="relative overflow-hidden bg-surface-2">
-          <div
-            className="pointer-events-none absolute inset-0 opacity-25"
-            style={{
-              backgroundImage: 'url(/images/ember-texture.png)',
-              backgroundSize: 'cover',
-              backgroundPosition: 'center',
-            }}
-            aria-hidden="true"
-          />
+          <SectionBackdrop variant="palms" />
           <div className="relative mx-auto max-w-5xl px-4 py-20 text-center sm:px-6 sm:py-24 lg:px-8">
             <Reveal>
-              <h2 className="text-balance text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+              <PhoenixMark
+                alt="Phoenix Windows Co. phoenix emblem"
+                className="mx-auto mb-5 size-16 drop-shadow-[0_0_20px_rgba(232,134,10,0.4)]"
+              />
+              <h2 className="flex items-center justify-center gap-3 text-balance text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
                 The 20% Pledge
               </h2>
               <p className="mx-auto mt-5 max-w-2xl text-pretty leading-relaxed text-muted-foreground">
@@ -215,8 +205,9 @@ export default function OurMissionPage() {
         <Divider />
 
         {/* Who We Support */}
-        <section className="bg-background">
-          <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 sm:py-24 lg:px-8">
+        <section className="relative overflow-hidden bg-background">
+          <SectionBackdrop variant="scenery" />
+          <div className="relative mx-auto max-w-6xl px-4 py-20 sm:px-6 sm:py-24 lg:px-8">
             <Reveal className="mx-auto max-w-2xl text-center">
               <h2 className="text-balance text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
                 Where Your Money Goes
@@ -254,7 +245,7 @@ export default function OurMissionPage() {
 
             <Reveal className="mt-8 text-center">
               <p className="mx-auto max-w-2xl text-sm italic text-muted-foreground">
-                As Phoenix Pane Co. grows, so will our giving. We are actively
+                As Phoenix Windows Co. grows, so will our giving. We are actively
                 seeking formal charity partnerships and will update this page as
                 relationships are established.
               </p>
@@ -265,8 +256,9 @@ export default function OurMissionPage() {
         <Divider />
 
         {/* CTA */}
-        <section className="bg-background">
-          <div className="mx-auto max-w-3xl px-4 py-20 text-center sm:px-6 sm:py-24 lg:px-8">
+        <section className="relative overflow-hidden bg-background">
+          <SectionBackdrop variant="scenery" />
+          <div className="relative mx-auto max-w-3xl px-4 py-20 text-center sm:px-6 sm:py-24 lg:px-8">
             <Reveal>
               <h2 className="text-balance text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
                 Ready to Make Your Windows Shine?

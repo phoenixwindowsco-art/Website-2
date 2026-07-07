@@ -1,6 +1,7 @@
 import Link from 'next/link'
-import { Flame } from 'lucide-react'
 import { Logo } from '@/components/logo'
+import { FlameIcon } from '@/components/flame-icon'
+import { PhoenixMark } from '@/components/phoenix-mark'
 import { InstagramIcon, FacebookIcon } from '@/components/social-icons'
 
 const quickLinks = [
@@ -17,7 +18,13 @@ export function SiteFooter() {
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid gap-10 md:grid-cols-3 md:items-start">
           <div>
-            <Logo />
+            <div className="flex items-center gap-3">
+              <PhoenixMark
+                className="size-14 rounded-xl ring-1 ring-accent/30"
+                alt="Phoenix Windows Co. phoenix emblem"
+              />
+              <Logo />
+            </div>
             <p className="mt-3 text-sm text-muted-foreground">
               Cleaning windows. Rebuilding communities.
             </p>
@@ -62,10 +69,10 @@ export function SiteFooter() {
 
         <div className="mt-10 flex flex-col items-center justify-between gap-3 border-t border-border pt-6 text-center sm:flex-row sm:text-left">
           <p className="text-sm text-muted-foreground">
-            © 2025 Phoenix Pane Co. All rights reserved.
+            © 2026 Phoenix Windows Co. All rights reserved.
           </p>
           <p className="flex items-center gap-2 text-sm font-medium text-accent">
-            <Flame className="size-4" aria-hidden="true" />
+            <FlameIcon className="size-4" />
             20% of every job donated to California fire relief
           </p>
         </div>

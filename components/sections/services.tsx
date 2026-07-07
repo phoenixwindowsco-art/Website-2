@@ -1,4 +1,4 @@
-import { Droplets, Layers, Sparkles, Building2 } from 'lucide-react'
+import { Layers, Sparkles, Building2, ShieldCheck } from 'lucide-react'
 import { Reveal } from '@/components/reveal'
 import { SectionBackdrop } from '@/components/section-backdrop'
 
@@ -7,7 +7,7 @@ const services = [
     icon: Sparkles,
     title: 'Exterior Window Cleaning',
     description:
-      'Professional exterior cleaning for streak-free results. Includes frame wipe-down and sill cleaning.',
+      'Professional exterior window cleaning in Pasadena CA and across Southern California for streak-free results. Includes frame and detail wipe-down.',
   },
   {
     icon: Layers,
@@ -16,10 +16,10 @@ const services = [
       'We tackle mineral deposits, ash residue, and stubborn buildup left behind by the California fires.',
   },
   {
-    icon: Droplets,
-    title: 'Screen Dusting',
+    icon: ShieldCheck,
+    title: 'Satisfaction Guaranteed',
     description:
-      'Complimentary light screen dusting included with every job.',
+      "If it's not streak-free and spotless, we'll make it right. Every job is backed by our satisfaction guarantee.",
   },
   {
     icon: Building2,
@@ -35,7 +35,7 @@ export function Services() {
       id="services"
       className="relative scroll-mt-28 overflow-hidden bg-surface-2"
     >
-      <SectionBackdrop variant="ember" />
+      <SectionBackdrop variant="palms" />
       <div className="relative mx-auto max-w-6xl px-4 py-20 sm:px-6 sm:py-24 lg:px-8">
         <Reveal className="mx-auto max-w-2xl text-center">
           <p className="text-sm font-semibold uppercase tracking-widest text-accent">

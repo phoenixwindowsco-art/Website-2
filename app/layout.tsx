@@ -14,9 +14,18 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'Phoenix Pane Co. — Window Cleaning That Gives Back',
+  title:
+    'Phoenix Windows Co. | Professional Window Cleaning in Pasadena & Altadena, CA',
   description:
-    'Streak-free, professional window cleaning for homes and businesses across Southern California. 20% of every job is donated to California fire relief.',
+    'Professional exterior window cleaning in Pasadena, Altadena, Arcadia, and the greater LA area. Streak-free results, free quotes, and 20% of every job donated to Eaton Fire relief.',
+  keywords: [
+    'Pasadena window cleaning',
+    'Altadena window cleaning',
+    'window cleaning Pasadena CA',
+    'exterior window cleaning Southern California',
+    'professional window cleaner Pasadena',
+    'window cleaning near me Pasadena',
+  ],
   generator: 'v0.app',
   icons: {
     icon: '/phoenix-badge.png',
@@ -29,6 +38,26 @@ export const viewport: Viewport = {
   themeColor: '#0a0a0f',
 }
 
+const localBusinessSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'LocalBusiness',
+  name: 'Phoenix Windows Co.',
+  description:
+    'Professional exterior window cleaning in Pasadena, Altadena, Arcadia, and the greater LA area. Streak-free results, free quotes, and 20% of every job donated to Eaton Fire relief.',
+  telephone: '(213) 425-8497',
+  email: 'phoenixwindowsco@gmail.com',
+  priceRange: '$$',
+  areaServed: [
+    'Pasadena',
+    'Altadena',
+    'Arcadia',
+    'Monrovia',
+    'La Canada',
+    'San Gabriel Valley',
+  ],
+  serviceType: 'Window Cleaning',
+}
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -39,6 +68,14 @@ export default function RootLayout({
       lang="en"
       className={`${dmSans.variable} ${geistMono.variable} bg-background`}
     >
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(localBusinessSchema),
+          }}
+        />
+      </head>
       <body className="font-sans antialiased">
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}

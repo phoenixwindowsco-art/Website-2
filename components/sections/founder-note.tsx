@@ -1,7 +1,8 @@
 import Link from 'next/link'
-import { Flame } from 'lucide-react'
 import { Reveal } from '@/components/reveal'
 import { SectionBackdrop } from '@/components/section-backdrop'
+import { FlameIcon } from '@/components/flame-icon'
+import { PhoenixMark } from '@/components/phoenix-mark'
 
 export function FounderNote() {
   return (
@@ -9,8 +10,9 @@ export function FounderNote() {
       <SectionBackdrop variant="scenery" />
       <div className="relative mx-auto max-w-3xl px-4 py-20 sm:px-6 sm:py-24 lg:px-8">
         <Reveal>
-          <p className="text-center text-sm font-semibold uppercase tracking-widest text-accent">
-            Why We&apos;re Different 🔥
+          <p className="flex items-center justify-center gap-2 text-center text-sm font-semibold uppercase tracking-widest text-accent">
+            Why We&apos;re Different
+            <FlameIcon className="size-4" />
           </p>
         </Reveal>
 
@@ -26,10 +28,9 @@ export function FounderNote() {
               aria-hidden="true"
             />
 
-            {/* Faint flame watermark */}
-            <Flame
-              className="pointer-events-none absolute -bottom-10 -right-8 size-72 text-accent/[0.06]"
-              aria-hidden="true"
+            {/* Faint phoenix watermark */}
+            <PhoenixMark
+              className="pointer-events-none absolute -bottom-12 -right-10 size-80 opacity-[0.06]"
             />
 
             {/* Decorative opening quotation mark */}
@@ -42,8 +43,9 @@ export function FounderNote() {
             </span>
 
             <div className="relative">
-              <h2 className="text-center text-balance text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
-                A Note From the Founder 🔥
+              <h2 className="flex items-center justify-center gap-3 text-center text-balance text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
+                A Note From the Founder
+                <FlameIcon className="size-7 sm:size-8" />
               </h2>
               <div className="mt-8 space-y-5 text-pretty font-serif text-lg leading-relaxed text-[#EEE8DC]">
                 <p>
@@ -51,7 +53,7 @@ export function FounderNote() {
                   with a squeegee, a mission, and a community I love.
                 </p>
                 <p>
-                  When you book with Phoenix Pane Co., you&apos;re not just
+                  When you book with Phoenix Windows Co., you&apos;re not just
                   getting clean windows. You&apos;re helping a neighbor give back
                   to neighbors. You&apos;re part of something that started in the
                   middle of one of the hardest moments of my life and turned
@@ -63,7 +65,7 @@ export function FounderNote() {
               {/* Amber divider above signature */}
               <div className="mt-8 h-px w-full bg-accent/40" aria-hidden="true" />
               <p className="mt-6 font-serif text-xl italic text-accent">
-                — [Your first name], Founder, Phoenix Pane Co.
+                — Austen Vahdat, Founder, Phoenix Windows Co.
               </p>
             </div>
           </div>

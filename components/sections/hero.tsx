@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { BadgeCheck, Heart } from 'lucide-react'
 import { Reveal } from '@/components/reveal'
+import { PhoenixMark } from '@/components/phoenix-mark'
 
 const badges = [
   {
@@ -27,10 +28,10 @@ export function Hero() {
         }}
         aria-hidden="true"
       />
-      {/* ~72% dark overlay so the scenery shows through but text stays fully readable */}
-      <div className="pointer-events-none absolute inset-0 bg-background/[0.72]" />
+      {/* 35% dark overlay so the California scenery is clearly visible while text stays readable */}
+      <div className="pointer-events-none absolute inset-0 bg-background/[0.35]" />
       {/* Soft gradient anchoring the copy for extra contrast at top/bottom */}
-      <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-background/70 via-background/40 to-background" />
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-background/60 via-background/25 to-background" />
       {/* Faint ember accent on top */}
       <div
         className="pointer-events-none absolute inset-0 bg-cover bg-center opacity-30 mix-blend-screen"
@@ -42,20 +43,28 @@ export function Hero() {
 
       <div className="relative mx-auto max-w-3xl px-4 py-24 text-center sm:px-6 sm:py-32 lg:px-8">
         <Reveal>
-          <h1 className="text-balance text-4xl font-bold tracking-tight text-foreground sm:text-6xl">
-            Phoenix Pane Co.
-          </h1>
+          <PhoenixMark
+            priority
+            alt="Phoenix Windows Co. rising phoenix emblem"
+            className="mx-auto size-24 drop-shadow-[0_0_25px_rgba(232,134,10,0.45)] sm:size-28"
+          />
         </Reveal>
         <Reveal delay={100}>
+          <h1 className="mt-6 text-balance text-4xl font-bold tracking-tight text-foreground sm:text-6xl">
+            Phoenix Windows Co.
+          </h1>
+        </Reveal>
+        <Reveal delay={200}>
           <p className="mt-4 text-balance text-xl font-semibold text-primary sm:text-2xl">
             Cleaning windows. Rebuilding communities.
           </p>
         </Reveal>
-        <Reveal delay={200}>
+        <Reveal delay={300}>
           <p className="mx-auto mt-6 max-w-2xl text-pretty leading-relaxed text-muted-foreground">
             Streak-free, professional window cleaning for homes and businesses
-            across Southern California — and we give back to a team that gives
-            back with every job.
+            across Southern California — proudly offering exterior window
+            cleaning in Pasadena, Altadena, and the greater LA area, giving back
+            to our community with every job.
           </p>
         </Reveal>
 

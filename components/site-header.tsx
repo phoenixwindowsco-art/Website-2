@@ -2,8 +2,9 @@
 
 import { useState } from 'react'
 import Link from 'next/link'
-import { Flame, Menu, X } from 'lucide-react'
+import { Menu, X } from 'lucide-react'
 import { Logo } from '@/components/logo'
+import { FlameIcon } from '@/components/flame-icon'
 
 const navLinks = [
   { label: 'Services', href: '/#services' },
@@ -20,7 +21,7 @@ export function SiteHeader() {
     <header className="sticky top-0 z-50">
       {/* Donation banner strip */}
       <div className="flex items-center justify-center gap-2 bg-accent px-4 py-2 text-center text-xs font-semibold text-accent-foreground sm:text-sm">
-        <Flame className="size-4 shrink-0" aria-hidden="true" />
+        <FlameIcon fill="currentColor" className="size-4 shrink-0" />
         <span>20% of every job donated to California fire relief</span>
       </div>
 

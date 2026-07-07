@@ -1,6 +1,6 @@
 import Link from 'next/link'
-import { Flame } from 'lucide-react'
 import { Reveal } from '@/components/reveal'
+import { FlameIcon } from '@/components/flame-icon'
 
 export function Mission() {
   return (
@@ -19,15 +19,15 @@ export function Mission() {
           <div className="relative mx-auto max-w-2xl">
             <p className="flex items-center justify-center gap-2 text-sm font-semibold uppercase tracking-widest text-accent">
               Our Mission
-              <Flame className="size-4" aria-hidden="true" />
+              <FlameIcon className="size-4" />
             </p>
             <h2 className="mt-3 text-balance text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
               Born From the{' '}
               <span className="text-accent">California Fires</span>
             </h2>
             <p className="mt-5 text-pretty leading-relaxed text-muted-foreground">
-              Phoenix Pane Co. was born from the Eaton Fires. We lost our home —
-              and turned that loss into a mission to serve our community.
+              Phoenix Windows Co. was born from the Eaton Fires. We lost our
+              home — and turned that loss into a mission to serve our community.
               That&apos;s why 20% of every job is donated to California fire
               relief.
             </p>
@@ -37,7 +37,7 @@ export function Mission() {
                 href="/our-mission"
                 className="inline-flex w-full items-center justify-center rounded-xl border border-primary px-5 py-3 text-center text-sm font-semibold text-primary transition-colors hover:bg-primary/10 sm:w-auto"
               >
-                Every clean makes Altadena a little stronger
+                Read Our Full Story
               </Link>
               <Link
                 href="/#quote"
